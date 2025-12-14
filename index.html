@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Card — Build This</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" role="group" aria-labelledby="card-title">
+      <div class="card-inner">
+        <div class="card-icon" aria-hidden="true">
+          <!-- simple info icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="11" stroke="#d1d5db" stroke-width="1.5" fill="#fff"/>
+            <rect x="11" y="10" width="2" height="6" rx="1" fill="#374151"/>
+            <rect x="11" y="6" width="2" height="2" rx="1" fill="#374151"/>
+          </svg>
+        </div>
+
+        <div class="card-body">
+          <h3 id="card-title" class="card-title">Title</h3>
+          <p class="card-text">
+            Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story.
+          </p>
+
+          <div class="card-actions">
+            <button class="btn" type="button">Button</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
